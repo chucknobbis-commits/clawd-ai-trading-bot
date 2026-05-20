@@ -1,0 +1,13 @@
+{
+  "folders": [
+    {
+      "name": "clawd",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "openclaw.devTeam.profile": "dev team",
+    "openclaw.devTeam.leadAgent": "project-manager",
+    "openclaw.devTeam.notes": "/Users/chucknorris/clawd/DEV_TEAM.md"
+  }
+}

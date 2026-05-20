@@ -1,0 +1,54 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "OpenClaw: List Dev Team",
+      "type": "shell",
+      "command": "openclaw agents list --bindings",
+      "problemMatcher": []
+    },
+    {
+      "label": "OpenClaw: Project Manager",
+      "type": "shell",
+      "command": "openclaw agent --agent project-manager --message '${input:projectMessage}'",
+      "problemMatcher": []
+    },
+    {
+      "label": "OpenClaw: App Architect",
+      "type": "shell",
+      "command": "openclaw agent --agent app-architect --message '${input:projectMessage}'",
+      "problemMatcher": []
+    },
+    {
+      "label": "OpenClaw: Autonomous Builder",
+      "type": "shell",
+      "command": "openclaw agent --agent autonomous-builder --message '${input:projectMessage}'",
+      "problemMatcher": []
+    },
+    {
+      "label": "OpenClaw: Code Surgeon",
+      "type": "shell",
+      "command": "openclaw agent --agent code-surgeon --message '${input:projectMessage}'",
+      "problemMatcher": []
+    },
+    {
+      "label": "OpenClaw: Senior Review Bridge",
+      "type": "shell",
+      "command": "openclaw agent --agent codex-senior-bridge --message '${input:projectMessage}'",
+      "problemMatcher": []
+    },
+    {
+      "label": "OpenClaw: Senior Authority Engineer",
+      "type": "shell",
+      "command": "openclaw agent --agent senior-authority-engineer --message '${input:projectMessage}'",
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "projectMessage",
+      "type": "promptString",
+      "description": "Message to send to the selected OpenClaw agent"
+    }
+  ]
+}

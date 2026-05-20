@@ -1,0 +1,23 @@
+{
+  "openclaw.devTeam.profile": "dev team",
+  "openclaw.devTeam.leadAgent": "project-manager",
+  "openclaw.devTeam.implementationAgents": [
+    "app-architect",
+    "autonomous-builder",
+    "code-surgeon"
+  ],
+  "openclaw.devTeam.reviewFlow": [
+    "codex-senior-bridge",
+    "senior-authority-engineer",
+    "project-manager"
+  ],
+  "openclaw.devTeam.workspace": "/Users/chucknorris/clawd",
+  "openclaw.devTeam.notes": "/Users/chucknorris/clawd/DEV_TEAM.md",
+  "python-envs.pythonProjects": [
+    {
+      "path": ".",
+      "envManager": "ms-python.python:venv",
+      "packageManager": "ms-python.python:pip"
+    }
+  ]
+}

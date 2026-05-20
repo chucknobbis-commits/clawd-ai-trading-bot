@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy>=1.25
+ccxt>=2.0
+python-dateutil>=2.8
+pytz>=2024.2
+matplotlib>=3.8
+pandas-ta>=0.6
+pyswisseph>=2.10
